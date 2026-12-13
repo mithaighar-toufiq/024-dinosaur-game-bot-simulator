@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#024 Dinosaur Game Bot Simulator</title><link rel="stylesheet" href="style.css"></head><body>
+<header><svg width="56" height="56" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#c96f1e"/><path d="M14 46 L26 46 L30 30 L40 22 L52 22 L48 30 L42 32 L44 46 L38 46 L34 38 L24 40 L22 46 Z" fill="#fff7e8"/><circle cx="47" cy="26" r="2.4" fill="#4a2f16"/></svg>
+<div><span class="tag">#024 · Intermediate</span><h1>Dinosaur Game Bot Simulator</h1><div>Jump the cacti yourself — or let a simulated bot play.</div></div></header>
+<main><section class="card">
+<p class="sim">SIMULATION — the bot plays only inside this page. It does not automate Chrome's dinosaur game or any other real game.</p>
+<canvas id="game" width="900" height="300" aria-label="Dinosaur runner game canvas"></canvas>
+<div class="row"><button id="startBtn">Start</button><button id="jumpBtn" class="alt">Jump (Space / tap)</button>
+<button id="duckBtn" class="alt">Duck (Down)</button><button id="pauseBtn" class="alt">Pause</button><button id="resetBtn" class="alt">Reset</button></div>
+<p id="msg" role="alert"></p>
+<div class="stats"><div>Score<b id="score">0</b></div><div>High score<b id="high">0</b></div>
+<div>Speed<b id="speed">1.0x</b></div><div>Obstacles cleared<b id="cleared">0</b></div></div>
+<h2>Bot simulation</h2>
+<div class="row"><button id="botBtn">Enable bot simulation</button><span id="botState">Bot: off — you are playing</span></div>
+<label>Bot reaction distance: <b id="reactVal">95</b>px (40–320; too late = crash, too early = land on cactus)
+<br><input type="range" id="react" min="40" max="320" step="5" value="95"></label>
+<div class="stats" style="margin-top:12px"><div>Bot jumps<b id="botJumps">0</b></div><div>Bot best score<b id="botBest">0</b></div>
+<div>Runs<b id="runs">0</b></div><div>Crashes<b id="crashes">0</b></div></div>
+<p>Keys: Space/Up arrow jump, Down arrow duck (fast-fall) · P pause. Touch: Jump/Duck buttons or tap the canvas.</p>
+</section></main><footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script>
+</body></html>
